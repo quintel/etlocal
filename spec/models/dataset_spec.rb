@@ -2,7 +2,7 @@ require 'rails_helper'
 
 describe Dataset do
   let(:dataset) {
-    Dataset.create!(name: 'Ameland', parent: 'nl', geo_id: 'AM31049', user: User.robot)
+    Dataset.create!(name: 'Ameland', parent: 'nl2023', geo_id: 'AM31049', user: User.robot)
   }
 
   it "it initializes a dataset from an Atlas dataset" do
@@ -14,7 +14,7 @@ describe Dataset do
   end
 
   it 'has a base dataset' do
-    expect(dataset.base_dataset).to eq 'nl'
+    expect(dataset.base_dataset).to eq 'nl2023'
   end
 
   context 'parent validation' do
@@ -59,7 +59,7 @@ describe Dataset do
     end
 
     it 'allows shared parents' do
-      dataset1 = Dataset.create!(name: 'Dataset1', parent: 'nl', geo_id: 'dataset1', user: User.robot)
+      dataset1 = Dataset.create!(name: 'Dataset1', parent: 'nl2023', geo_id: 'dataset1', user: User.robot)
       dataset2 = Dataset.create!(name: 'Dataset2', parent: 'test1_ameland', geo_id: 'dataset2', user: User.robot)
 
       dataset1.parent = 'test1_ameland'
@@ -82,7 +82,7 @@ describe Dataset do
   context 'with a parent in ETsource' do
     let(:ameland_dataset) do
       Dataset.new(
-        name: 'Ameland', parent: 'nl', user: User.robot, geo_id: 'GM3040'
+        name: 'Ameland', parent: 'nl2023', user: User.robot, geo_id: 'GM3040'
       )
     end
 
@@ -100,7 +100,7 @@ describe Dataset do
     end
 
     let(:eland) do
-      Dataset.create!(name: 'Eland', parent: 'nl', geo_id: 'AM3568', user: User.robot)
+      Dataset.create!(name: 'Eland', parent: 'nl2023', geo_id: 'AM3568', user: User.robot)
     end
 
     context 'with an exactly matching geo_id query' do
@@ -120,7 +120,7 @@ describe Dataset do
 
   describe '#editable_attributes_before' do
     let(:dataset) {
-      Dataset.create!(name: 'Ameland', parent: 'nl', geo_id: 'AM31049', user: User.robot)
+      Dataset.create!(name: 'Ameland', parent: 'nl2023', geo_id: 'AM31049', user: User.robot)
     }
 
     it 'returns an EditableAttributesCollection' do
@@ -142,11 +142,11 @@ describe Dataset do
 
   context 'dataset inheritance chain' do
     let!(:root_dataset) do
-      Dataset.create!(name: 'Netherlands', geo_id: 'nl', parent: 'nl', user: User.robot)
+      Dataset.create!(name: 'Netherlands', geo_id: 'nl2023', parent: 'nl2023', user: User.robot)
     end
 
     let!(:child_dataset) do
-      Dataset.create!(name: 'Ameland', parent: 'nl', geo_id: 'test1_ameland', user: User.robot)
+      Dataset.create!(name: 'Ameland', parent: 'nl2023', geo_id: 'test1_ameland', user: User.robot)
     end
 
     let!(:grandchild_dataset) do
@@ -159,18 +159,18 @@ describe Dataset do
 
     it 'has the correct parent hierarchy' do
       expect(grandchild_dataset.parent).to eq('test1_ameland')
-      expect(child_dataset.parent).to eq('nl')
-      expect(root_dataset.parent).to eq('nl')
+      expect(child_dataset.parent).to eq('nl2023')
+      expect(root_dataset.parent).to eq('nl2023')
     end
 
     it 'has the correct base dataset (immediate parent)' do
       expect(grandchild_dataset.base_dataset).to eq('test1_ameland')
-      expect(child_dataset.base_dataset).to eq('nl')
-      expect(root_dataset.base_dataset).to eq('nl')
+      expect(child_dataset.base_dataset).to eq('nl2023')
+      expect(root_dataset.base_dataset).to eq('nl2023')
     end
 
     it 'demonstrates inheritance chain works with existing fixtures' do
-      expect(root_dataset.geo_id).to eq('nl')
+      expect(root_dataset.geo_id).to eq('nl2023')
       expect(child_dataset.geo_id).to eq('test1_ameland')
       expect(grandchild_dataset.geo_id).to eq('urk')
 

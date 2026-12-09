@@ -94,7 +94,7 @@ RSpec.describe CSVImporter do
       let(:data) do
         <<~CSV
           geo_id,name,parent,present_number_of_apartments_before_1945
-          GM0340,My First Area,nl,5
+          GM0340,My First Area,nl2023,5
         CSV
       end
 
@@ -120,7 +120,7 @@ RSpec.describe CSVImporter do
       let(:data) do
         <<~CSV
           geo_id,name,parent,present_number_of_apartments_before_1945
-          GM0340,,nl,5
+          GM0340,,nl2023,5
         CSV
       end
 
@@ -152,7 +152,7 @@ RSpec.describe CSVImporter do
       let(:data) do
         <<~CSV
           geo_id,name,parent,present_number_of_apartments_before_1945
-          GM0340,My First Area,nl,5
+          GM0340,My First Area,nl2023,5
         CSV
       end
 
@@ -710,7 +710,7 @@ RSpec.describe CSVImporter do
       let(:data) do
         <<~CSV
           geo_id,parent,name,number_of_inhabitants
-          GM0340,nl,,5
+          GM0340,nl2023,,5
         CSV
       end
 
@@ -755,7 +755,7 @@ RSpec.describe CSVImporter do
       let(:data) do
         <<~CSV
           geo_id,parent,name,number_of_inhabitants
-          GM0340,nl,My First Area,5
+          GM0340,nl2023,My First Area,5
         CSV
       end
 
@@ -864,7 +864,7 @@ RSpec.describe CSVImporter do
     let(:data) do
       <<~CSV
         geo_id,parent,name,present_number_of_apartments_before_1945
-        GM0340,nl,ABC,5
+        GM0340,nl2023,ABC,5
       CSV
     end
 
@@ -901,7 +901,7 @@ RSpec.describe CSVImporter do
     let(:data) do
       <<~CSV
         geo_id,parent,name,data_source,present_number_of_apartments_before_1945
-        GM0340,nl,ABC,entso,5
+        GM0340,nl2023,ABC,entso,5
       CSV
     end
 

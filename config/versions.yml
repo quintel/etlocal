@@ -1,5 +1,7 @@
 versions:
   - name: "latest"
     freeze_date: null
+  - name: "2027"
+    freeze_date: "2026-12-10 09:00:00 UTC"
   - name: "2025.01"
     freeze_date: "2025-04-04 09:00:00 UTC"

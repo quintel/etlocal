@@ -48,7 +48,6 @@ nl:
     ro: Romenië
     se: Zweden
     si: Slovenië
-    sg: Singapore
     "no": Noorwegen           # Quotation marks required, otherwise no is read as a boolean False
     rs: Servië
     ch: Zwitserland

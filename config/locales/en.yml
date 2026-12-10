@@ -124,7 +124,6 @@ en:
     pt: Portugal
     ro: Romania
     se: Sweden
-    sg: Singapore
     si: Slovenia
     "no": Norway          # Quotation marks required, otherwise no is read as a boolean False
     rs: Serbia

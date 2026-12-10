@@ -13,7 +13,7 @@ describe DatasetEditForm do
     it "has a negative number of inhabitants" do
       commit_form = DatasetEditForm.new(
         number_of_inhabitants: -1,
-        parent: 'nl'
+        parent: 'nl2023'
       )
 
       expect(commit_form.valid?).to eq(false)
@@ -22,7 +22,7 @@ describe DatasetEditForm do
     it "number of inhabitants is 0" do
       commit_form = DatasetEditForm.new(
         number_of_inhabitants: 0,
-        parent: 'nl'
+        parent: 'nl2023'
       )
 
       expect(commit_form.valid?).to eq(false)
@@ -40,7 +40,7 @@ describe DatasetEditForm do
   it 'has all the attributes of the transformer dataset cast' do
     commit_form = DatasetEditForm.new(
       number_of_inhabitants: 50,
-      parent: 'nl'
+      parent: 'nl2023'
     )
 
     expect(commit_form.valid?).to eq(true)
@@ -48,7 +48,7 @@ describe DatasetEditForm do
 
   context "submitting" do
     let(:commit_form) {
-      DatasetEditForm.new(number_of_inhabitants: 20, parent: 'nl')
+      DatasetEditForm.new(number_of_inhabitants: 20, parent: 'nl2023')
     }
 
     it "build a dataset edit for commit" do

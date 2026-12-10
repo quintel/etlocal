@@ -4,26 +4,26 @@ require 'rails_helper'
 
 RSpec.describe GitFiles do
   context 'when globbing files without a parent dataset' do
-    let(:dataset) { Atlas::Dataset.find(:nl) }
+    let(:dataset) { Atlas::Dataset.find(:nl2023) }
     let(:files) { described_class.glob(dataset, %w[curves/**/*.csv]) }
 
     it 'includes files in the top-level directory' do
-      expected = Pathname.new('datasets/nl/curves/a.csv')
+      expected = Pathname.new('datasets/nl2023/curves/a.csv')
       expect(files.find { |f| f.git_path == expected }).not_to be_nil
     end
 
     it 'includes files in subdirectories' do
-      expected = Pathname.new('datasets/nl/curves/weather/default/b.csv')
+      expected = Pathname.new('datasets/nl2023/curves/weather/default/b.csv')
       expect(files.find { |f| f.git_path == expected }).not_to be_nil
     end
   end
 
   context 'with overlapping glob patterns' do
-    let(:dataset) { Atlas::Dataset.find(:nl) }
+    let(:dataset) { Atlas::Dataset.find(:nl2023) }
     let(:files) { described_class.glob(dataset, %w[curves/**/*.csv curves/*.csv]) }
 
     it 'does not duplicate paths' do
-      expected = Pathname.new('datasets/nl/curves/a.csv')
+      expected = Pathname.new('datasets/nl2023/curves/a.csv')
       expect(files.count { |f| f.git_path == expected }).to eq(1)
     end
   end
@@ -38,7 +38,7 @@ RSpec.describe GitFiles do
     end
 
     it 'does not include overwritten files from the parent dataset' do
-      expected = Pathname.new('datasets/nl/curves/a.csv')
+      expected = Pathname.new('datasets/nl2023/curves/a.csv')
       expect(files.find { |f| f.git_path == expected }).to be_nil
     end
   end
@@ -72,8 +72,8 @@ RSpec.describe GitFiles do
       allow(Atlas).to receive(:data_dir).and_return(Rails.root)
 
       file = described_class.new(
-        Rails.root.join('spec/fixtures/etsource/datasets/nl/nl.full.ad'),
-        Pathname.new('nl.full.ad'),
+        Rails.root.join('spec/fixtures/etsource/datasets/nl2023/nl2023.full.ad'),
+        Pathname.new('nl2023.full.ad'),
         false
       )
 
@@ -84,7 +84,7 @@ RSpec.describe GitFiles do
       allow(Atlas).to receive(:data_dir).and_return(Rails.root)
 
       file = described_class.new(
-        Rails.root.join('spec/fixtures/etsource/datasets/nl/nope.ad'),
+        Rails.root.join('spec/fixtures/etsource/datasets/nl2023/nope.ad'),
         Pathname.new('nope.ad'),
         false
       )

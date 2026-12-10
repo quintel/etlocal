@@ -3,6 +3,6 @@ FactoryBot.define do
     user
     geo_id { 'test1' }
     name { 'ameland' }
-    parent { 'nl' }
+    parent { 'nl2023' }
   end
 end

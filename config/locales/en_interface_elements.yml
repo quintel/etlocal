@@ -20,25 +20,6 @@ en:
         co2_emission_1990: 'CO<sub>2</sub> emissions in 1990'
         co2_emission_1990_aviation_bunkers: 'CO<sub>2</sub> emissions international aviation in 1990'
         co2_emission_1990_marine_bunkers: 'CO<sub>2</sub> emissions international shipping in 1990'
-        energetic_emissions_other_ghg_households: "Households"
-        energetic_emissions_other_ghg_buildings: "Buildings"
-        energetic_emissions_other_ghg_transport: "Transport"
-        energetic_emissions_other_ghg_agriculture: "Agriculture"
-        energetic_emissions_other_ghg_industry: "Industry"
-        energetic_emissions_other_ghg_energy: "Energy sector"
-        non_energetic_emissions_co2_chemical_industry: "Industry - Chemical industry"
-        non_energetic_emissions_co2_other_industry: "Industry - Other sub sectors"
-        non_energetic_emissions_co2_waste_management: "Industry - Waste management"
-        non_energetic_emissions_co2_agriculture_manure: "Agriculture - manure"
-        non_energetic_emissions_co2_agriculture_soil_cultivation: "Agriculture - soil cultivation"
-        indirect_emissions_co2: "Indirect CO<sub>2</sub> emissions"
-        non_energetic_emissions_other_ghg_chemical_industry: "Industry - Chemical industry"
-        non_energetic_emissions_other_ghg_other_industry: "Industry - Other sub sectors"
-        non_energetic_emissions_other_ghg_waste_management: "Industry - Waste management"
-        non_energetic_emissions_other_ghg_agriculture_fermentation: "Agriculture - fermentation"
-        non_energetic_emissions_other_ghg_agriculture_manure: "Agriculture - manure"
-        non_energetic_emissions_other_ghg_agriculture_soil_cultivation: "Agriculture - soil cultivation"
-        non_energetic_emissions_other_ghg_agriculture_other: "Agriculture - other"
 
         file_carriers_coal_co2_conversion_per_mj: Coal
         file_carriers_crude_oil_co2_conversion_per_mj: Oil

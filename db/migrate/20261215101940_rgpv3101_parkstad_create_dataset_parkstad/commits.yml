@@ -1,0 +1,5 @@
+---
+- fields:
+  - :all
+  message: 'Sum of the following areas: Brunssum, Heerlen, Kerkrade, Landgraaf, Simpelveld,
+    Voerendaal, Beekdaelen'

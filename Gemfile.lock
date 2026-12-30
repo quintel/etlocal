@@ -1,7 +1,7 @@
 GIT
   remote: https://github.com/quintel/atlas.git
-  revision: 3ef80536894d1fc90a83c8243f8cb62c48e8f565
-  ref: 3ef8053
+  revision: 7e93296cd389c489bca4113ea4a3911be5c58012
+  ref: 7e93296
   specs:
     atlas (1.0.0)
       activemodel (>= 7)
@@ -31,8 +31,8 @@ GIT
 
 GIT
   remote: https://github.com/quintel/transformer.git
-  revision: 90ce36b5aa1bb9b74180c92246bf493cd82b9953
-  ref: 90ce36b
+  revision: cf8d89cc4e126379093ffd7c8527b43aca2340b2
+  ref: cf8d89c
   specs:
     transformer (1.0.0)
       atlas (~> 1.0)

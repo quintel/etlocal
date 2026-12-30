@@ -20,10 +20,6 @@ nl:
     groups:
       # area
       area_co2_emission_1990: "CO<sub>2</sub>-emissies 1990"
-      area_ghg: "Uitstoot broeikasgassen"
-      energetic_other_ghg: "Energetische uitstoot van broeikasgassen (excl. CO<sub>2</sub>)"
-      non_energetic_co2: "Niet-energetische uitstoot van CO<sub>2</sub>"
-      non_energetic_other_ghg: "Niet-energetische uitstoot van broeikasgassen (excl. CO<sub>2</sub>)"
       area_emission_factors: Emissiefactoren
       area_emission_factors_general: Algemeen
       area_emission_factors_transport_fuels: Transportbrandstoffen

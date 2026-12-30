@@ -181,12 +181,6 @@ nl:
         Het ETM vergelijkt de toekomstige CO<sub>2</sub>-uitstoot met de emissieniveaus van 1990,
         aangezien dit een veelvoorkomend referentiepunt is in het (inter)nationale klimaatbeleid.
         Voor een overzicht van de methode die het ETM hanteert, kijk op onze <a target="_blank" href="https://docs.energytransitionmodel.com/main/co2-1990-emissions">documentatie</a>.
-      area_ghg: |
-        De uitstoot van CO<sub>2</sub> door energiegebruik ('energetische uitstoot') wordt door het ETM uitgerekend
-        op basis van de energieverbruiken per sector. Naast energetische CO<sub>2</sub> is er ook nog energetische uitstoot van
-        andere broeikasgassen (zoals methaan en lachgas) en niet-energetische uitstoot van broeikasgassen (bijv. van dieren). Deze uitstoot
-        komt in het ETM aan bod in de <a target="_blank" href="https://pro.energytransitionmodel.com/scenario/emissions/other_emissions">emissiessectie</a>.
-        Hieronder staat de huidige uitstoot van deze emissiescategorieën. De eenheid is megaton CO<sub>2</sub>-equivalenten.
       area_electricity_grid_costs: |
         Huidige totale investeringskosten per netniveau
       area_electricity_grid_capacity: |

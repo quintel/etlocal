@@ -178,11 +178,6 @@ en:
         The ETM compares future CO<sub>2</sub> emissions with 1990 emission levels,
         as this is a frequently occurring point of reference in (inter) national climate policy.
         For an overview of the method used by the ETM, see our <a target="_blank" href="https://docs.energytransitionmodel.com/main/co2-1990-emissions">documentation</a>.
-      area_ghg: |
-        The ETM calculates the energetic emissions of CO<sub>2</sub> based on the energy demands per sector. Apart from energetic CO<sub>2</sub>
-        regions also have energetic emissions from other greenhouse gases (such as methane and nitrous oxide) as well as non-energetic emissions
-        (for example from animals). These emissions are included in the ETM in the <a target="_blank" href="https://pro.energytransitionmodel.com/scenario/emissions/other_emissions">emissions section</a>.
-        Below you can find the present emissions for these emission categories. The unit is megaton CO<sub>2</sub> equivalent.
       area_electricity_grid_costs: |
         Current total investment costs per grid level
       area_electricity_grid_capacity: |

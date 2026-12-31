@@ -40,8 +40,8 @@ gem 'config'
 
 gem 'git'
 
-gem 'transformer', ref: 'cf8d89c', github: 'quintel/transformer'
-gem 'atlas',       ref: '7e93296', github: 'quintel/atlas'
+gem 'transformer', ref: '764adf0', github: 'quintel/transformer'
+gem 'atlas',       ref: 'd86dc99', github: 'quintel/atlas'
 gem 'rubel',       ref: '9fe7010', github: 'quintel/rubel'
 gem 'refinery',    ref: '36b8e34', github: 'quintel/refinery'
 
